@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Operating systems
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+!.env.template
+
+# Generated data and model artifacts
+data/generated/
+**/data/generated/
+*.ckpt
+*.h5
+*.model
+*.onnx
+*.pth
+*.pt
+*.safetensors
+*.weights
