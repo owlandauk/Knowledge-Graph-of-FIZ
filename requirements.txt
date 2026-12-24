@@ -1,0 +1,9 @@
+rdflib
+SPARQLWrapper
+pandas
+numpy
+networkx
+matplotlib
+pyvis
+jupyterlab
+ipykernel
